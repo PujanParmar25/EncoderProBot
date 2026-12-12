@@ -1,0 +1,11 @@
+services:
+  encoderxpro:
+    build: .
+    container_name: encoderxpro
+    restart: unless-stopped
+    env_file:
+      - config.env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./workdir:/app/workdir

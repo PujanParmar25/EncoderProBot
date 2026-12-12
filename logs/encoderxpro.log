@@ -1,0 +1,449 @@
+06-Dec-26 18:09:15 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+06-Dec-26 18:09:30 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+06-Dec-26 18:09:30 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+06-Dec-26 18:12:02 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:12:02 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:12:02 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:12:02 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_22.txt -y -i downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mkv
+06-Dec-26 18:12:02 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:12:02 - ENCODERXPRO - ERROR - Task failed
+Traceback (most recent call last):
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 186, in process_task
+    await _encode_and_upload(filepath, message, msg)
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 256, in _encode_and_upload
+    encoded_path = await encode_video(filepath, message.from_user.id, msg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ENCODERXPRO\encoderxpro\utils\ffmpeg.py", line 254, in encode_video
+    proc = await asyncio.create_subprocess_exec(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_events.py", line 400, in _make_subprocess_transport
+    transp = _WindowsSubprocessTransport(self, protocol, args, shell,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_subprocess.py", line 36, in __init__
+    self._start(args=args, shell=shell, stdin=stdin, stdout=stdout,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_events.py", line 878, in _start
+    self._proc = windows_utils.Popen(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_utils.py", line 153, in __init__
+    super().__init__(args, stdin=stdin_rfd, stdout=stdout_wfd,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:12:03 - ENCODERXPRO - WARNING - Cleanup failed for downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 32] The process cannot access the file because it is being used by another process: 'downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv'
+06-Dec-26 18:13:52 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:13:52 - pyrogram.dispatcher - ERROR - Unhandled exception: [WinError 32] The process cannot access the file because it is being used by another process: 'downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv'
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\dispatcher.py", line 383, in _dispatch_to_handlers
+    await self._execute_handler(handler, *args)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\dispatcher.py", line 410, in _execute_handler
+    await handler.callback(self.client, *args)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\handlers\message_handler.py", line 154, in resolve_future_or_callback
+    await self.original_callback(client, message, *args)
+  File "C:\ENCODERXPRO\encoderxpro\plugins\encode.py", line 107, in mediainfo_cmd
+    os.remove(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv'
+06-Dec-26 18:15:39 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:15:40 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:15:40 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:15:40 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_28.txt -y -i downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mkv
+06-Dec-26 18:15:40 - ENCODERXPRO - WARNING - ffprobe failed on downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:15:40 - ENCODERXPRO - ERROR - Task failed
+Traceback (most recent call last):
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 186, in process_task
+    await _encode_and_upload(filepath, message, msg)
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 256, in _encode_and_upload
+    encoded_path = await encode_video(filepath, message.from_user.id, msg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ENCODERXPRO\encoderxpro\utils\ffmpeg.py", line 254, in encode_video
+    proc = await asyncio.create_subprocess_exec(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_events.py", line 400, in _make_subprocess_transport
+    transp = _WindowsSubprocessTransport(self, protocol, args, shell,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_subprocess.py", line 36, in __init__
+    self._start(args=args, shell=shell, stdin=stdin, stdout=stdout,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_events.py", line 878, in _start
+    self._proc = windows_utils.Popen(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_utils.py", line 153, in __init__
+    super().__init__(args, stdin=stdin_rfd, stdout=stdout_wfd,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+06-Dec-26 18:20:15 - root - INFO - Stop signal received (SIGINT). Exiting...
+06-Dec-26 18:20:15 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+06-Dec-26 18:22:19 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+06-Dec-26 18:22:28 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+06-Dec-26 18:22:28 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+06-Dec-26 18:26:47 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_32.txt -y -i downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv -c:v libx264 -pix_fmt yuv420p -preset superfast -crf 24 -tune animation -coder 0 -map 0:v? -map_chapters 0 -map_metadata 0 -c:a copy -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mkv
+06-Dec-26 18:37:58 - ENCODERXPRO - WARNING - Failed to mirror to LOG_CHANNEL: Telegram says: [400 CHANNEL_INVALID] (caused by "channels.GetChannels") Pyrogram 2.3.69 thinks: The channel parameter is invalid
+06-Dec-26 18:45:50 - root - INFO - Stop signal received (SIGINT). Exiting...
+06-Dec-26 18:45:50 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+06-Dec-26 19:07:03 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+06-Dec-26 19:07:07 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+06-Dec-26 19:07:07 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+06-Dec-26 19:13:12 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_43.txt -y -i downloads/movie.mkv -c:v libx264 -pix_fmt yuv420p -preset superfast -crf 24 -tune animation -coder 0 -map 0:v? -map_chapters 0 -map_metadata 0 -c:s copy -c:t copy -map 0:s? -map 0:t? -c:a copy -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/movie_ENCODERXPRO.mkv
+06-Dec-26 19:26:23 - ENCODERXPRO - ERROR - Task failed
+Traceback (most recent call last):
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 196, in process_task
+    await _encode_and_upload(dest, message, msg)
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 258, in _encode_and_upload
+    raise RuntimeError("Encoding failed or was cancelled.")
+RuntimeError: Encoding failed or was cancelled.
+06-Dec-26 19:26:36 - root - INFO - Stop signal received (SIGINT). Exiting...
+06-Dec-26 19:26:36 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+06-Dec-26 21:18:16 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+06-Dec-26 21:18:21 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+06-Dec-26 21:18:21 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+06-Dec-26 21:27:07 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_47.txt -y -i downloads/movie.mkv -c:v libx264 -pix_fmt yuv420p -preset superfast -crf 24 -tune animation -coder 0 -map 0:v? -map_chapters 0 -map_metadata 0 -c:s copy -c:t copy -map 0:s? -map 0:t? -c:a copy -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/movie_ENCODERXPRO.mkv
+06-Dec-26 21:56:44 - google_auth_oauthlib.flow - INFO - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=975876924309-eratv6c8uhr39tctg6hm18e54qmmsdp0.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A3193%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=NoSyjwcZKktG4PysMJm0cWEyUamUh7&code_challenge=0JttmytuL9eRmH0QMyswDOd2ZsQnInUvb088AF8wRJ0&code_challenge_method=S256&access_type=offline
+06-Dec-26 21:59:48 - google_auth_oauthlib.flow - INFO - "GET /?state=NoSyjwcZKktG4PysMJm0cWEyUamUh7&iss=https://accounts.google.com&code=4/0Abco6UncZ_ZPKxBEMutmP3Ayr7FDp3-dSEOHPtHBdQXrxhiNsrFwk0Rwys50jEzNsM6JpA&scope=https://www.googleapis.com/auth/drive HTTP/1.1" 200 65
+06-Dec-26 22:47:42 - ENCODERXPRO - ERROR - GDrive upload failed: EOF occurred in violation of protocol (_ssl.c:2427)
+06-Dec-26 22:47:42 - pyrogram.connection.connection - WARNING - Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+06-Dec-26 22:47:42 - pyrogram.connection.connection - WARNING - Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+06-Dec-26 22:47:44 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-2061' coro=<Session.restart() done, defined at C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py:188> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 146, in send
+    await self.writer.drain()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 392, in drain
+    await self._protocol._drain_helper()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 166, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 126, in start
+    await self.send(
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 360, in send
+    raise e
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 357, in send
+    await self.connection.send(payload)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\connection.py", line 81, in send
+    await self.protocol.send(data)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp_abridged.py", line 39, in send
+    await super().send(
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 149, in send
+    raise OSError(e)
+OSError: Connection lost
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 190, in restart
+    await self.start()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 152, in start
+    await self.stop()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 178, in stop
+    await self.recv_task
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 311, in recv_worker
+    packet = await self.connection.recv()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\connection.py", line 84, in recv
+    return await self.protocol.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 156, in recv
+    chunk = await asyncio.wait_for(
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 713, in read
+    await self._wait_for_data('read')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 531, in _wait_for_data
+    raise RuntimeError(
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+06-Dec-26 22:47:45 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-2060' coro=<Session.restart() done, defined at C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py:188> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 123, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 371, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 190, in restart
+    await self.start()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 152, in start
+    await self.stop()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 178, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+06-Dec-26 22:48:44 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:48:59 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:49:15 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:49:30 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:49:46 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:50:01 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:50:01 - pyrogram.session.session - WARNING - [10] Retrying "messages.EditMessage" due to: Connection lost
+06-Dec-26 22:50:17 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:50:36 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:50:52 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:51:07 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:51:23 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:51:38 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:51:54 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:52:09 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:52:25 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:52:40 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:52:56 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:52:56 - pyrogram.session.session - WARNING - [10] Retrying "messages.SendMessage" due to: Connection lost
+06-Dec-26 22:53:11 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:53:11 - ENCODERXPRO - ERROR - Task failed
+Traceback (most recent call last):
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 196, in process_task
+    await _encode_and_upload(dest, message, msg)
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 260, in _encode_and_upload
+    link = await upload_output(encoded_path, message, msg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ENCODERXPRO\encoderxpro\utils\uploader.py", line 49, in upload_output
+    return await _upload_direct_link(filepath, filename, file_size, message, msg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ENCODERXPRO\encoderxpro\utils\uploader.py", line 130, in _upload_direct_link
+    await message.reply_text(text, disable_web_page_preview=True)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\types\messages_and_media\message.py", line 1611, in reply_text
+    return await self._client.send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\methods\messages\send_message.py", line 212, in send_message
+    r = await self.invoke(rpc)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\methods\advanced\invoke.py", line 80, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 443, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 443, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 443, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 433, in invoke
+    raise e from None
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 420, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 360, in send
+    raise e
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 357, in send
+    await self.connection.send(payload)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\connection.py", line 81, in send
+    await self.protocol.send(data)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp_abridged.py", line 39, in send
+    await super().send(
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 149, in send
+    raise OSError(e)
+OSError: Connection lost
+06-Dec-26 22:53:26 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:53:42 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:53:57 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:54:13 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:54:28 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:54:44 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:54:59 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:55:15 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:55:30 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:55:46 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 22:55:46 - pyrogram.session.session - WARNING - [10] Retrying "messages.EditMessage" due to: Connection lost
+06-Dec-26 22:56:02 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:03:36 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:03:51 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:04:07 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:04:22 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:04:38 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:04:53 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:05:09 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:05:24 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:05:40 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:05:55 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:05:55 - pyrogram.session.session - WARNING - [10] Retrying "updates.GetState" due to: Connection lost
+06-Dec-26 23:06:11 - asyncio - WARNING - socket.send() raised exception.
+06-Dec-26 23:06:21 - root - INFO - Stop signal received (SIGINT). Exiting...
+06-Dec-26 23:06:21 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+07-Dec-26 21:52:53 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+07-Dec-26 21:53:01 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+07-Dec-26 21:53:01 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+07-Dec-26 22:23:42 - root - INFO - Stop signal received (SIGINT). Exiting...
+07-Dec-26 22:23:42 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+07-Dec-26 22:25:47 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+07-Dec-26 22:25:54 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+07-Dec-26 22:25:54 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+07-Dec-26 22:30:32 - root - INFO - Stop signal received (SIGINT). Exiting...
+07-Dec-26 22:30:32 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+07-Dec-26 22:36:30 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+07-Dec-26 22:36:35 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+07-Dec-26 22:36:35 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+07-Dec-26 22:38:54 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_70.txt -y -i downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv -c:v libx264 -pix_fmt yuv420p -preset superfast -crf 24 -tune animation -coder 0 -map 0:v? -map_chapters 0 -map_metadata 0 -c:a copy -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mkv
+07-Dec-26 22:46:36 - ENCODERXPRO - WARNING - Failed to mirror to LOG_CHANNEL: Telegram says: [400 CHANNEL_INVALID] (caused by "channels.GetChannels") Pyrogram 2.3.69 thinks: The channel parameter is invalid
+07-Dec-26 22:53:31 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-1680' coro=<Session.restart() done, defined at C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py:188> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 146, in send
+    await self.writer.drain()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 392, in drain
+    await self._protocol._drain_helper()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 166, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 126, in start
+    await self.send(
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 360, in send
+    raise e
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 357, in send
+    await self.connection.send(payload)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\connection.py", line 81, in send
+    await self.protocol.send(data)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp_abridged.py", line 39, in send
+    await super().send(
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 149, in send
+    raise OSError(e)
+OSError: Connection lost
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 190, in restart
+    await self.start()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 152, in start
+    await self.stop()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 178, in stop
+    await self.recv_task
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 311, in recv_worker
+    packet = await self.connection.recv()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\connection.py", line 84, in recv
+    return await self.protocol.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\connection\transport\tcp\tcp.py", line 156, in recv
+    chunk = await asyncio.wait_for(
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 713, in read
+    await self._wait_for_data('read')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\streams.py", line 531, in _wait_for_data
+    raise RuntimeError(
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+07-Dec-26 22:53:32 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-1679' coro=<Session.restart() done, defined at C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py:188> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 123, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 371, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 190, in restart
+    await self.start()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 152, in start
+    await self.stop()
+  File "C:\Users\pujan\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\pyrogram\session\session.py", line 178, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+07-Dec-26 22:54:13 - root - INFO - Stop signal received (SIGINT). Exiting...
+07-Dec-26 22:54:13 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+07-Dec-26 23:13:14 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+07-Dec-26 23:13:17 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+07-Dec-26 23:13:17 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+07-Dec-26 23:15:07 - root - INFO - Stop signal received (SIGINT). Exiting...
+07-Dec-26 23:15:07 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+08-Dec-26 13:14:24 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+08-Dec-26 13:14:38 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+08-Dec-26 13:14:38 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+08-Dec-26 13:15:25 - root - INFO - Stop signal received (SIGINT). Exiting...
+08-Dec-26 13:15:25 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+08-Dec-26 13:16:06 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+08-Dec-26 13:16:10 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+08-Dec-26 13:16:10 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+08-Dec-26 13:19:14 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_90.txt -y -i downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv -c:v libx264 -pix_fmt yuv420p -preset superfast -crf 24 -tune animation -coder 0 -map 0:v? -map_chapters 0 -map_metadata 0 -c:a copy -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a title=Encoded by @ENCODERXPROBOT -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mkv
+08-Dec-26 13:21:08 - ENCODERXPRO - ERROR - Task failed
+Traceback (most recent call last):
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 200, in process_task
+    await _encode_and_upload(filepath, message, msg)
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 272, in _encode_and_upload
+    raise RuntimeError("Encoding failed or was cancelled.")
+RuntimeError: Encoding failed or was cancelled.
+08-Dec-26 13:21:16 - root - INFO - Stop signal received (SIGINT). Exiting...
+08-Dec-26 13:21:16 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+08-Dec-26 13:24:02 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+08-Dec-26 13:24:05 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+08-Dec-26 13:24:05 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+08-Dec-26 13:26:22 - root - INFO - Stop signal received (SIGINT). Exiting...
+08-Dec-26 13:26:22 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+08-Dec-26 13:41:46 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+08-Dec-26 13:41:49 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+08-Dec-26 13:41:49 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+08-Dec-26 13:42:58 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.telegra.ph: Cannot connect to host api.telegra.ph:443 ssl:default [The specified network name is no longer available]
+08-Dec-26 13:42:58 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.graph.org: Cannot connect to host api.graph.org:443 ssl:default [getaddrinfo failed]
+08-Dec-26 13:45:49 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_109.txt -y -i downloads/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD.mkv -c:v libx264 -pix_fmt yuv420p -preset superfast -crf 24 -tune animation -coder 0 -map 0:v? -map_chapters 0 -map_metadata 0 -c:a copy -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a:0 title=psjjsjjjsj - HIN -metadata:s:s title=Encoded by @ENCODERXPROBOT -threads 0 encodes/Resident Evil (2007) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mkv
+08-Dec-26 13:57:45 - ENCODERXPRO - WARNING - Failed to mirror to LOG_CHANNEL: Telegram says: [400 CHANNEL_INVALID] (caused by "channels.GetChannels") Pyrogram 2.3.69 thinks: The channel parameter is invalid
+08-Dec-26 13:58:36 - root - INFO - Stop signal received (SIGINT). Exiting...
+08-Dec-26 13:58:36 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+08-Dec-26 14:13:16 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+08-Dec-26 14:13:26 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+08-Dec-26 14:13:26 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+08-Dec-26 14:15:10 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.telegra.ph: Cannot connect to host api.telegra.ph:443 ssl:default [The specified network name is no longer available]
+08-Dec-26 14:15:11 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.graph.org: Cannot connect to host api.graph.org:443 ssl:default [getaddrinfo failed]
+08-Dec-26 14:15:39 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.telegra.ph: Cannot connect to host api.telegra.ph:443 ssl:default [The specified network name is no longer available]
+08-Dec-26 14:15:39 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.graph.org: Cannot connect to host api.graph.org:443 ssl:default [getaddrinfo failed]
+08-Dec-26 14:16:53 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.telegra.ph: Cannot connect to host api.telegra.ph:443 ssl:default [The specified network name is no longer available]
+08-Dec-26 14:16:53 - ENCODERXPRO - WARNING - Telegraph publish failed on https://api.graph.org: Cannot connect to host api.graph.org:443 ssl:default [getaddrinfo failed]
+08-Dec-26 14:19:18 - root - INFO - Stop signal received (SIGINT). Exiting...
+08-Dec-26 14:19:18 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+10-Dec-26 11:37:49 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+10-Dec-26 11:38:10 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+10-Dec-26 11:38:10 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+10-Dec-26 12:34:12 - root - INFO - Stop signal received (SIGINT). Exiting...
+10-Dec-26 12:34:12 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
+10-Dec-26 12:57:18 - ENCODERXPRO - INFO - Starting ENCODERXPRO Bot...
+10-Dec-26 12:57:24 - ENCODERXPRO - INFO - Bot started as @ENCODERXPROBOT (9221797291)
+10-Dec-26 12:57:24 - ENCODERXPRO - INFO - DDL Server listening on http://0.0.0.0:8080 (public: https://your-domain-or-vps-ip:8080)
+10-Dec-26 13:24:35 - ENCODERXPRO - INFO - Running FFmpeg: ffmpeg -hide_banner -loglevel error -progress downloads/progress_157.txt -y -i downloads/Resident Evil (2016) DuelAudio 480p @BluRayMoviesHD.mkv -c:v libx265 -pix_fmt yuv420p10le -preset ultrafast -crf 18 -tune animation -r 30 -map 0:v? -map_chapters 0 -map_metadata 0 -vf subtitles=encodes/157.ass -c:a aac -map 0:a? -metadata title=Encoded by @ENCODERXPROBOT -metadata artist=ENCODERXPRO -metadata encoded_by=ENCODERXPRO -metadata:s:v title=Encoded by @ENCODERXPROBOT -metadata:s:a:0 title=psjjsjjjsj - [Downloadfury.com] -metadata:s:a:1 title=psjjsjjjsj - [Downloadfury.com] -metadata:s:s:0 title=psjjsjjjsj - [Downloadfury.com] -threads 0 encodes/Resident Evil (2016) DuelAudio 480p @BluRayMoviesHD_ENCODERXPRO.mp4
+10-Dec-26 13:36:05 - ENCODERXPRO - ERROR - Task failed
+Traceback (most recent call last):
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 200, in process_task
+    await _encode_and_upload(filepath, message, msg)
+  File "C:\ENCODERXPRO\encoderxpro\utils\helper.py", line 273, in _encode_and_upload
+    raise RuntimeError("Encoding failed or was cancelled.")
+RuntimeError: Encoding failed or was cancelled.
+10-Dec-26 13:36:14 - root - INFO - Stop signal received (SIGINT). Exiting...
+10-Dec-26 13:36:14 - ENCODERXPRO - INFO - Stopping ENCODERXPRO...
