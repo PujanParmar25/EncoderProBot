@@ -1,0 +1,4 @@
+config.env
+*.session
+workdir/
+__pycache__/
