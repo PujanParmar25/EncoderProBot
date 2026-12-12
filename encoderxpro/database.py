@@ -24,7 +24,7 @@ def default_task_settings() -> dict:
         "cabac": False,          # True | False
         "reframe": "PASS",       # PASS | 4 | 8 | 16
         # Stage 2: Audio
-        "audio_codec": "AAC",    # Source | E-AC3 | AC3 | AAC | OPUS | ALAC
+        "audio_codec": "Source", # Source | E-AC3 | AC3 | AAC | OPUS | ALAC
         "audio_bitrate": "Source",  # Source | 400 | 320 | 256 | 224 | 192 | 160 | 128
         "sample_rate": "Source", # Source | 44.1 kHz | 48 kHz
         "channels": "Source",    # Source | 1.0 | 2.0 | 2.1 | 5.1 | 7.1
