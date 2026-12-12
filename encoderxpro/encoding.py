@@ -58,7 +58,7 @@ def validate_encoding_settings(settings: dict, probe_data: dict | None = None) -
     """
     warnings: list[str] = []
     ext = settings.get("ext", "MKV").upper()
-    audio_codec = settings.get("audio_codec", "AAC")
+    audio_codec = settings.get("audio_codec", "Source")
     codec = settings.get("codec", "H.265")
     tune = settings.get("tune", "Film")
     cabac = bool(settings.get("cabac", False))
@@ -151,7 +151,7 @@ def build_ffmpeg_command(
         cmd += ["-r", FPS_MAP[fps]]
 
     # Stage 2: Audio Encoding
-    audio_codec = settings.get("audio_codec", "AAC")
+    audio_codec = settings.get("audio_codec", "Source")
     if audio_codec == "Source":
         cmd += ["-c:a", "copy"]
     else:
@@ -170,6 +170,9 @@ def build_ffmpeg_command(
         ch = settings.get("channels", "Source")
         if ch in CHANNEL_MAP:
             cmd += ["-ac", CHANNEL_MAP[ch]]
+        elif audio_codec == "AAC":
+            # Normalize uncommon channel layouts/sample rates that cause FFmpeg 7 aac (-22 EINVAL)
+            cmd += ["-af", "aformat=sample_rates=48000|44100|32000|24000|22050:channel_layouts=mono|stereo|3.0|4.0|5.0|5.1|7.1"]
 
     # Subtitles & Container Flags
     if ext == "MP4":
@@ -180,7 +183,7 @@ def build_ffmpeg_command(
     # Stage 3: Metadata
     cmd += build_metadata_args(probe_data, settings)
 
-    cmd += ["-threads", "0", output_path]
+    cmd += ["-max_muxing_queue_size", "4096", "-threads", "0", output_path]
     return cmd
 
 
